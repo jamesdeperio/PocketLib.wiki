@@ -15,8 +15,8 @@ Date.isTimeBetween(argStartTime: Date, argEndTime: Date): Boolean
 ```kotlin
 if("123".isNumber())
 
-val valid = "Abc123".hasNumber()
+val isValid:Boolean = "Abc123".hasNumber()
 
-val valid = "14:10:30".isTimeBetween("14:00:00","15:00:00")
+val isValid:Boolean = "14:10:30".isTimeBetween("14:00:00","15:00:00")
 
 ```

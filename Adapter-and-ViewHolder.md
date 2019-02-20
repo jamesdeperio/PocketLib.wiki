@@ -1,4 +1,3 @@
-# PocketLib Adapter and ViewHolder
 * easy to create multiple viewholder for the recyclerview.
 * less boilerplates.
 

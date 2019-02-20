@@ -1,5 +1,6 @@
+* a simple builder to create view pager.
 ```kotlin
-childFragmentManager.replace {
+childFragmentManager.createViewPager {
    this.viewPager
    this.tabLayout = TAB_LAYOUT // optional
    this.pageTransformer = VIEW_PAGER.PAGE_TRANSFORMER //optional

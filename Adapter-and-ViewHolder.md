@@ -61,3 +61,11 @@ adapter.addViewHolder(content) // index 2 itemViewType
 recyclerView.setAdapter(adapter)
 recyclerView.layoutManager = LAYOUT_MANAGER
 ```
+#### Pocketlib Layout Manager
+```kotlin
+import 	jdp.pocketlib.layoutManager
+
+LinearLayoutManager(context: Context, horizontal: Int, reverseLayout: Boolean)
+GridLayoutManager(context: Context, spanCount: Int, orientation: Int, reverseLayout: Boolean)
+StaggeredGridLayoutManager(spanCount: Int, orientation: Int)
+```

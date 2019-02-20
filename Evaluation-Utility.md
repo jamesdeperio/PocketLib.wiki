@@ -1,4 +1,4 @@
-# EVALUATION Utility
+# Evaluation Utility
 ```kotlin
 String.isNumber():Boolean
 

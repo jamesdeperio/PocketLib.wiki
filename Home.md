@@ -18,6 +18,16 @@
 ```groovy
 dependencies {
     implementation 'com.github.jamesdeperio:PocketLib:3.1.0'
+
+     //To use BaseSwipeFragment include 
+    implementation 'me.yokeyword:swipebackfragment:0.4.0'
+
+    //To use EventBusManager include 
+    implementation 'io.reactivex.rxjava2:rxjava:x.x.x'
+    implementation 'io.reactivex.rxjava2:rxandroid:x.x.x'
+
+    //To use Dialog include 
+    implementation 'com.airbnb.android:lottie:2.7.0' 
 }
 ```
 - better if you will consider using [CodePocketBuilder](https://github.com/jamesdeperio/CodePocketBuilder)

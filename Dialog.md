@@ -14,7 +14,7 @@ Dialog.Type.DIALOG_STATIC_IMAGE
 
 #### Usage
 ```kotlin
-var dialog = Dialog(context = context,type = PocketDialog.Type.DIALOG_WARNING,isFullScreen = false).apply {
+var dialog = Dialog(context = context,type = Dialog.Type.DIALOG_WARNING,isFullScreen = false).apply {
    this.okAction //(customize the ok button)
    this.cancelAction //(customize the cancel button)
    this.title //(customized the title textview)
